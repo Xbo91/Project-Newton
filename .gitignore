@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+
+# Environment files with secrets
+.env
+.env.local
+openclaw-gateway/.env
+
+# Logs and OS files
+*.log
+.DS_Store
